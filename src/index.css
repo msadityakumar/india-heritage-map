@@ -6,6 +6,10 @@
   --color-text-muted: #8a7f6f;
   --color-accent: #bc5b3b;
   --color-accent-dark: #8c4128;
+  --color-visited: #4a7c59;
+  --color-visited-dark: #35593f;
+  --color-want: #c08a2d;
+  --color-want-dark: #8f6620;
 
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,

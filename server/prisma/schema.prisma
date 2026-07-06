@@ -7,8 +7,29 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+model User {
+  id           String               @id @default(uuid())
+  email        String               @unique
+  passwordHash String
+  createdAt    DateTime             @default(now())
+  sessions     Session[]
+  statuses     UserMonumentStatus[]
+
+  @@map("users")
+}
+
+model Session {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@map("sessions")
+}
+
 model Monument {
-  id          String @id
+  id          String               @id
   name        String
   lat         Float
   lng         Float
@@ -17,6 +38,26 @@ model Monument {
   era         String
   description String
   imageUrl    String?
+  statuses    UserMonumentStatus[]
 
   @@map("monuments")
+}
+
+enum MonumentStatus {
+  VISITED
+  WANT_TO_VISIT
+}
+
+model UserMonumentStatus {
+  id         String         @id @default(uuid())
+  userId     String
+  user       User           @relation(fields: [userId], references: [id])
+  monumentId String
+  monument   Monument       @relation(fields: [monumentId], references: [id])
+  status     MonumentStatus
+  createdAt  DateTime       @default(now())
+  updatedAt  DateTime       @updatedAt
+
+  @@unique([userId, monumentId])
+  @@map("user_monument_statuses")
 }

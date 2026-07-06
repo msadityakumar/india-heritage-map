@@ -4,15 +4,17 @@ export interface Filters {
   dynasty: string;
   era: string;
   state: string;
+  list: string; // "" | "VISITED" | "WANT_TO_VISIT" — only meaningful when signed in
 }
 
 interface FilterBarProps {
   monuments: Monument[];
   filters: Filters;
+  showListFilter: boolean;
   onChange: (f: Filters) => void;
 }
 
-export default function FilterBar({ monuments, filters, onChange }: FilterBarProps) {
+export default function FilterBar({ monuments, filters, showListFilter, onChange }: FilterBarProps) {
   function unique(key: keyof Pick<Monument, "dynasty" | "era" | "state">) {
     return [...new Set(monuments.map((m) => m[key]))].sort();
   }
@@ -42,8 +44,19 @@ export default function FilterBar({ monuments, filters, onChange }: FilterBarPro
         {unique("state").map((s) => <option key={s} value={s}>{s}</option>)}
       </select>
 
+      {showListFilter && (
+        <select className="filter-select" value={filters.list} onChange={(e) => set("list", e.target.value)}>
+          <option value="">All monuments</option>
+          <option value="VISITED">Visited</option>
+          <option value="WANT_TO_VISIT">Want to visit</option>
+        </select>
+      )}
+
       {active && (
-        <button className="filter-clear" onClick={() => onChange({ dynasty: "", era: "", state: "" })}>
+        <button
+          className="filter-clear"
+          onClick={() => onChange({ dynasty: "", era: "", state: "", list: "" })}
+        >
           Clear all
         </button>
       )}

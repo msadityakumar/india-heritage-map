@@ -1,3 +1,5 @@
+export type MonumentStatus = "VISITED" | "WANT_TO_VISIT";
+
 export interface Monument {
   id: string;
   name: string;
