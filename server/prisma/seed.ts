@@ -760,7 +760,14 @@ const monuments = [
 
 async function main() {
   for (const m of monuments) {
-    await prisma.monument.upsert({ where: { id: m.id }, update: m, create: m });
+    // A null imageUrl here means "no hand-picked image" — leave whatever
+    // download-images.ts has already stored instead of wiping it.
+    const { imageUrl, ...withoutImage } = m;
+    await prisma.monument.upsert({
+      where: { id: m.id },
+      update: imageUrl ? m : withoutImage,
+      create: m,
+    });
   }
   console.log(`Seeded ${monuments.length} monuments`);
 }

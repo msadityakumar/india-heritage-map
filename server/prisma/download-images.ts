@@ -2,10 +2,13 @@
  * download-images.ts
  *
  * For every monument with a null imageUrl, this script:
- *   1. Queries the Wikipedia API to find the page's lead image filename
- *   2. Fetches the Wikimedia Commons URL for that image at 1920 px width
- *   3. Downloads the file to ../../public/monument-images/
- *   4. Updates the DB record with the local path via Prisma
+ *   1. Finds the monument's Wikipedia page — via the WIKI_TITLES override
+ *      below if present, otherwise by searching for "<name> <state>"
+ *   2. Queries the Wikipedia API for the page's lead image — and if the page
+ *      has none (montage leads etc.), searches Wikimedia Commons directly
+ *   3. Fetches the Wikimedia Commons URL for that image at 1920 px width
+ *   4. Downloads the file to ../../public/monument-images/
+ *   5. Updates the DB record with the local path via Prisma
  *
  * Run from the server/ directory:
  *   npm run download-images
@@ -23,7 +26,9 @@ const USER_AGENT =
 
 const prisma = new PrismaClient();
 
-// ── Wikipedia page titles for each monument id ──────────────────────────────
+// ── Optional Wikipedia page-title overrides ─────────────────────────────────
+// New monuments do NOT need an entry here — the script falls back to the
+// Wikipedia search API. Add an override only when search picks the wrong page.
 const WIKI_TITLES: Record<string, string> = {
   "chand-baori": "Chand Baori",
   "kumbhalgarh-fort": "Kumbhalgarh Fort",
@@ -85,6 +90,14 @@ async function wikiGet(url: string): Promise<unknown> {
   return res.json();
 }
 
+async function searchWikipediaTitle(query: string): Promise<string | null> {
+  const url =
+    `https://en.wikipedia.org/w/api.php?action=query&list=search` +
+    `&srsearch=${encodeURIComponent(query)}&srlimit=1&srprop=&format=json`;
+  const data = (await wikiGet(url)) as { query: { search: { title: string }[] } };
+  return data.query.search[0]?.title ?? null;
+}
+
 async function getWikipediaImageFilename(title: string): Promise<string | null> {
   const url =
     `https://en.wikipedia.org/w/api.php?action=query&prop=pageimages` +
@@ -92,6 +105,16 @@ async function getWikipediaImageFilename(title: string): Promise<string | null> 
   const data = (await wikiGet(url)) as { query: { pages: Record<string, { pageimage?: string }> } };
   const page = Object.values(data.query.pages)[0];
   return page?.pageimage ?? null;
+}
+
+async function searchCommonsImage(query: string): Promise<string | null> {
+  const url =
+    `https://commons.wikimedia.org/w/api.php?action=query&list=search` +
+    `&srnamespace=6&srlimit=5&srprop=&format=json` +
+    `&srsearch=${encodeURIComponent(query)}`;
+  const data = (await wikiGet(url)) as { query: { search: { title: string }[] } };
+  const hit = data.query.search.find((r) => /\.(jpe?g|png|webp)$/i.test(r.title));
+  return hit ? hit.title.replace(/^File:/, "") : null;
 }
 
 async function getCommonsImageUrl(filename: string): Promise<string | null> {
@@ -149,19 +172,29 @@ async function main() {
     const monument = pending[i];
     const prefix = `[${i + 1}/${pending.length}] ${monument.id}`;
 
-    const wikiTitle = WIKI_TITLES[monument.id];
-    if (!wikiTitle) {
-      console.log(`${prefix}  ✗  No Wikipedia title configured — skipping`);
-      fail++;
-      continue;
-    }
-
     try {
-      process.stdout.write(`${prefix}  → searching Wikipedia for "${wikiTitle}"… `);
+      let wikiTitle = WIKI_TITLES[monument.id];
+      let titleSource = "override";
+      if (!wikiTitle) {
+        const found = await searchWikipediaTitle(`${monument.name} ${monument.state}`);
+        if (!found) {
+          console.log(`${prefix}  ✗  No Wikipedia page found by search`);
+          fail++;
+          continue;
+        }
+        wikiTitle = found;
+        titleSource = "search";
+      }
 
-      const filename = await getWikipediaImageFilename(wikiTitle);
+      process.stdout.write(`${prefix}  → "${wikiTitle}" (${titleSource})… `);
+
+      let filename = await getWikipediaImageFilename(wikiTitle);
       if (!filename) {
-        console.log(`✗  no lead image found`);
+        process.stdout.write(`no lead image, trying Commons search… `);
+        filename = await searchCommonsImage(wikiTitle);
+      }
+      if (!filename) {
+        console.log(`✗  no image found`);
         fail++;
         continue;
       }
