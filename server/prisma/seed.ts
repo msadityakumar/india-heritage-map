@@ -138,7 +138,7 @@ const monuments = [
     era: "9th century CE",
     description:
       "A 13-storey stepped well with 3,500 narrow steps arranged in a perfect geometric grid descending 30 metres to the water. Built over nearly two centuries, it is one of the deepest and most visually striking stepwells in India.",
-    imageUrl: null,
+    imageUrl: "/monument-images/chand-baori.jpg",
   },
   {
     id: "kumbhalgarh-fort",
@@ -150,7 +150,7 @@ const monuments = [
     era: "15th century CE",
     description:
       "The fort's outer wall stretches 36 kilometres — the world's second-longest continuous wall after the Great Wall of China. Birthplace of Maharana Pratap, it was never successfully stormed in its entire history.",
-    imageUrl: null,
+    imageUrl: "/monument-images/kumbhalgarh-fort.jpg",
   },
   {
     id: "jaisalmer-fort",
@@ -162,7 +162,7 @@ const monuments = [
     era: "12th century CE",
     description:
       "One of the only fully inhabited forts in the world. Built from golden-yellow sandstone, it glows amber at sunset — earning Jaisalmer the name 'the Golden City.' Over 3,000 people still live and trade within its walls.",
-    imageUrl: null,
+    imageUrl: "/monument-images/jaisalmer-fort.jpg",
   },
 
   // Madhya Pradesh
@@ -176,7 +176,7 @@ const monuments = [
     era: "16th–17th century CE",
     description:
       "A complex of palaces, temples, and cenotaphs on a river island in the Betwa. The Chhatris lining the riverside — domed memorial pavilions of Bundela rulers — are among the finest funerary monuments in Central India.",
-    imageUrl: null,
+    imageUrl: "/monument-images/orchha.jpg",
   },
   {
     id: "mandu",
@@ -188,7 +188,7 @@ const monuments = [
     era: "15th century CE",
     description:
       "A ruined medieval city spread across a plateau, famous for the Jahaz Mahal (Ship Palace), designed to look like a ship when its courtyards flooded with rainwater. The love story of Sultan Baz Bahadur and the singer Rupmati is set here.",
-    imageUrl: null,
+    imageUrl: "/monument-images/mandu.jpg",
   },
   {
     id: "gwalior-fort",
@@ -200,7 +200,7 @@ const monuments = [
     era: "8th–16th century CE",
     description:
       "A sandstone citadel rising 100 metres sheer from the plain, described by Babur as 'the pearl among fortresses in Hind.' The Man Mandir Palace inside is decorated with vivid blue-and-yellow tilework and carries carved kiosks on the parapet.",
-    imageUrl: null,
+    imageUrl: "/monument-images/gwalior-fort.jpg",
   },
 
   // Uttar Pradesh
@@ -214,7 +214,7 @@ const monuments = [
     era: "7th–16th century CE",
     description:
       "One of India's most ancient hill forts, perched on the Vindhya plateau at 700 metres. The site contains rock-cut sculptures, a sacred tank, cave temples, and Chandela-era inscriptions — most tourists have never heard of it.",
-    imageUrl: null,
+    imageUrl: "/monument-images/kalinjar-fort.jpg",
   },
   {
     id: "fatehpur-sikri",
@@ -226,7 +226,7 @@ const monuments = [
     era: "16th century CE",
     description:
       "Akbar's grand planned capital, built in 15 years and abandoned after just 14 years of occupation — possibly due to water shortage. The Buland Darwaza at 54 metres remains the tallest gateway in the world.",
-    imageUrl: null,
+    imageUrl: "/monument-images/fatehpur-sikri.jpg",
   },
   {
     id: "sarnath",
@@ -238,7 +238,7 @@ const monuments = [
     era: "3rd century BCE onward",
     description:
       "Where the Buddha delivered his first sermon after attaining enlightenment. The Lion Capital of Ashoka found here — now India's national emblem — stood atop a polished sandstone pillar in the 3rd century BCE.",
-    imageUrl: null,
+    imageUrl: "/monument-images/sarnath.jpg",
   },
 
   // Karnataka
@@ -252,7 +252,7 @@ const monuments = [
     era: "6th–7th century CE",
     description:
       "Four rock-cut temples carved into sandstone cliffs above a green lake. Cave 3 contains some of the earliest large Vaishnava carvings in Deccan art, including an 18-armed Nataraja and a massive Trivikrama panel.",
-    imageUrl: null,
+    imageUrl: "/monument-images/badami-caves.jpg",
   },
   {
     id: "aihole",
@@ -264,7 +264,7 @@ const monuments = [
     era: "4th–8th century CE",
     description:
       "Considered the birthplace of Indian temple architecture, with over 125 temples in a single town — an open-air laboratory where Chalukya craftsmen experimented from flat-roofed halls to the earliest curved Nagara shikharas.",
-    imageUrl: null,
+    imageUrl: "/monument-images/aihole.jpg",
   },
   {
     id: "pattadakal",
@@ -276,7 +276,7 @@ const monuments = [
     era: "7th–8th century CE",
     description:
       "UNESCO World Heritage Site where Chalukya kings held coronations. Nine of its ten temples are in the Dravidian style, but one — the Papanatha — fuses Nagara and Dravidian, representing a daring architectural experiment.",
-    imageUrl: null,
+    imageUrl: "/monument-images/pattadakal.jpg",
   },
   {
     id: "vittala-temple",
@@ -288,7 +288,7 @@ const monuments = [
     era: "15th–16th century CE",
     description:
       "Home to the iconic stone chariot and musical pillars that emit different notes when struck. The chariot's wheels once rotated on stone bearings. Construction began under Devaraya II and was never fully completed.",
-    imageUrl: null,
+    imageUrl: "/monument-images/vittala-temple.jpg",
   },
   {
     id: "virupaksha-temple",
@@ -300,7 +300,7 @@ const monuments = [
     era: "7th century CE onward",
     description:
       "Still a functioning Hindu temple after 1,300 years, with a seven-storey gopuram visible from miles away. The main shrine casts an inverted image of the tower on its inner wall — an optical phenomenon produced by a pinhole effect.",
-    imageUrl: null,
+    imageUrl: "/monument-images/virupaksha-temple.jpg",
   },
   {
     id: "bidar-fort",
@@ -312,7 +312,7 @@ const monuments = [
     era: "14th–15th century CE",
     description:
       "The capital fort of the Bahmani Sultanate, with elaborate Persian tilework and a triple moat unusual in the Deccan. Bidar is also home to Bidriware, a local craft of black metal inlaid with silver invented here.",
-    imageUrl: null,
+    imageUrl: "/monument-images/bidar-fort.jpg",
   },
   {
     id: "chitradurga-fort",
@@ -324,7 +324,7 @@ const monuments = [
     era: "17th–18th century CE",
     description:
       "A multi-walled hill fort spread over 15 km², with 19 secret entries, 38 bastions, and 4 main gates. Folk legend credits Onake Obavva — a common woman — with holding off an entire army single-handedly through one of those secret passages.",
-    imageUrl: null,
+    imageUrl: "/monument-images/chitradurga-fort.jpg",
   },
   {
     id: "shravanabelagola",
@@ -336,7 +336,7 @@ const monuments = [
     era: "10th century CE",
     description:
       "A 58-foot monolithic statue of the Jain sage Bahubali, carved from a single granite boulder atop a hill. Every 12 years it is anointed with milk, saffron, and gold powder in the Mahamastakabhisheka ceremony attended by millions.",
-    imageUrl: null,
+    imageUrl: "/monument-images/shravanabelagola.jpg",
   },
   {
     id: "belur-temple",
@@ -348,7 +348,7 @@ const monuments = [
     era: "12th century CE",
     description:
       "Took 103 years to build under three Hoysala kings. The outer walls carry 648 decorative panels of celestial women — no two alike — plus dense friezes of elephants, horses, and foliage carved in chloritic schist (soapstone).",
-    imageUrl: null,
+    imageUrl: "/monument-images/belur-temple.jpg",
   },
 
   // Telangana
@@ -362,7 +362,7 @@ const monuments = [
     era: "13th–17th century CE",
     description:
       "Built on a granite hill 120 metres high, the fort has an acoustic system so precise that a clap at the main entrance is audible clearly at the summit 90 metres away. Golconda was also the world's primary diamond-trading hub for centuries.",
-    imageUrl: null,
+    imageUrl: "/monument-images/golconda-fort.jpg",
   },
   {
     id: "warangal-fort",
@@ -374,7 +374,7 @@ const monuments = [
     era: "12th–13th century CE",
     description:
       "Originally a four-gate fortress with a moat, today famous for its tall carved gateway arches — the Kakatiya Kala Thoranam — that became the official symbol of Telangana state. The 1000-Pillar Temple nearby features a star-shaped ground plan.",
-    imageUrl: null,
+    imageUrl: "/monument-images/warangal-fort.jpg",
   },
   {
     id: "ramappa-temple",
@@ -386,7 +386,7 @@ const monuments = [
     era: "13th century CE",
     description:
       "UNESCO World Heritage Site built with lightweight porous bricks that float on water — possibly to reduce load on soft ground. The only temple in India named after its sculptor rather than its deity: the master craftsman Ramappa.",
-    imageUrl: null,
+    imageUrl: "/monument-images/ramappa-temple.jpg",
   },
   {
     id: "qutb-shahi-tombs",
@@ -398,7 +398,7 @@ const monuments = [
     era: "16th–17th century CE",
     description:
       "Seven rulers of the Qutb Shahi dynasty built their own tombs in a garden complex during their lifetimes. The tombs blend Persian, Pashtun, and Hindu architecture, and surround a mosque and a bathhouse.",
-    imageUrl: null,
+    imageUrl: "/monument-images/qutb-shahi-tombs.jpg",
   },
 
   // Andhra Pradesh
@@ -412,7 +412,7 @@ const monuments = [
     era: "16th century CE",
     description:
       "Famous for its 'hanging pillar' — one of 70 pillars that does not fully rest on the ground; a cloth can be passed beneath it. The ceiling paintings in the Natya Mandapa are among the finest surviving Vijayanagara murals.",
-    imageUrl: null,
+    imageUrl: "/monument-images/lepakshi-temple.jpg",
   },
 
   // Maharashtra
@@ -426,7 +426,7 @@ const monuments = [
     era: "2nd century BCE – 6th century CE",
     description:
       "30 rock-cut Buddhist caves whose paintings — depicting Jataka tales with sophisticated anatomy and emotional depth — are masterpieces of ancient world art. Lost for over 1,300 years before a British officer stumbled upon them while hunting in 1819.",
-    imageUrl: null,
+    imageUrl: "/monument-images/ajanta-caves.jpg",
   },
   {
     id: "ellora-caves",
@@ -438,7 +438,7 @@ const monuments = [
     era: "6th–11th century CE",
     description:
       "34 caves cut into basalt representing Buddhist, Hindu, and Jain traditions side by side. The Kailasa Temple (Cave 16) is the world's largest monolithic rock excavation — two million tonnes of rock removed by hammer and chisel alone.",
-    imageUrl: null,
+    imageUrl: "/monument-images/ellora-caves.jpg",
   },
   {
     id: "daulatabad-fort",
@@ -450,7 +450,7 @@ const monuments = [
     era: "12th–14th century CE",
     description:
       "Sultan Muhammad bin Tughluq relocated the entire population of Delhi here in 1327 — then abandoned the city two years later. The fort's spiral entrance tunnel was designed to disorient attackers with heat, darkness, and hidden traps.",
-    imageUrl: null,
+    imageUrl: "/monument-images/daulatabad-fort.jpg",
   },
   {
     id: "lonar-crater",
@@ -462,7 +462,7 @@ const monuments = [
     era: "c. 50,000 years ago (temples: 7th–12th century CE)",
     description:
       "A nearly circular lake formed by a meteorite impact 52,000 years ago — one of only four hyper-velocity impact craters in basaltic rock on Earth. Medieval Hindu and Buddhist temples ring its edge, adding a human layer to the geological wonder.",
-    imageUrl: null,
+    imageUrl: "/monument-images/lonar-crater.jpg",
   },
   {
     id: "kanheri-caves",
@@ -474,7 +474,7 @@ const monuments = [
     era: "1st century BCE – 10th century CE",
     description:
       "Over 100 Buddhist caves carved into a basalt hill inside what is now a national park in Mumbai — one of the largest Buddhist cave complexes accessible in any major world city. The rock-cut water-management system still channels rainwater as intended.",
-    imageUrl: null,
+    imageUrl: "/monument-images/kanheri-caves.jpg",
   },
 
   // Bihar
@@ -488,7 +488,7 @@ const monuments = [
     era: "5th–12th century CE",
     description:
       "UNESCO World Heritage Site and the world's first residential university, hosting up to 10,000 students and 2,000 teachers from China, Korea, Persia, and beyond. Its nine-storey library, the Dharmaganja, burned for three months when destroyed.",
-    imageUrl: null,
+    imageUrl: "/monument-images/nalanda.jpg",
   },
   {
     id: "vikramashila",
@@ -500,7 +500,7 @@ const monuments = [
     era: "8th–12th century CE",
     description:
       "Founded by Pala king Dharmapala as a rival to Nalanda, specialising in Vajrayana and Tantric Buddhism. Destroyed by Bakhtiyar Khilji in 1203 — the same campaign that ended Buddhist monastic education in India for centuries.",
-    imageUrl: null,
+    imageUrl: "/monument-images/vikramashila.jpg",
   },
   {
     id: "rohtasgarh-fort",
@@ -512,7 +512,7 @@ const monuments = [
     era: "7th–16th century CE",
     description:
       "A massive hilltop fort at 1,500 feet accessible by only four steep pathways. Its position in the Kaimur Range made it virtually impossible to besiege — it was never successfully stormed throughout its history.",
-    imageUrl: null,
+    imageUrl: "/monument-images/rohtasgarh-fort.jpg",
   },
   {
     id: "mahabodhi-temple",
@@ -524,7 +524,7 @@ const monuments = [
     era: "3rd century BCE (reconstructed 5th–6th century CE)",
     description:
       "UNESCO World Heritage Site marking the exact spot where the Buddha attained enlightenment. The 55-metre diamond-shaped spire is one of the earliest examples of fully developed Indian brick temple architecture, still standing after 1,500 years.",
-    imageUrl: null,
+    imageUrl: "/monument-images/mahabodhi-temple.jpg",
   },
 
   // Gujarat
@@ -538,7 +538,7 @@ const monuments = [
     era: "c. 2400–1900 BCE",
     description:
       "Home to the world's earliest known dockyard — a 37-metre basin connected to an estuary, allowing ships to lock in and out with tides. Lothal also had a bead factory and what appears to be the earliest known use of a compass-like tool.",
-    imageUrl: null,
+    imageUrl: "/monument-images/lothal.jpg",
   },
   {
     id: "dholavira",
@@ -550,7 +550,7 @@ const monuments = [
     era: "c. 3000–1500 BCE",
     description:
       "UNESCO World Heritage Site on the Rann of Kutch. Its defining feature is a sophisticated water conservation system — a network of reservoirs and rock-cut channels designed to capture every drop of seasonal rain. Also holds what may be the world's oldest signboard.",
-    imageUrl: null,
+    imageUrl: "/monument-images/dholavira.jpg",
   },
   {
     id: "champaner-pavagadh",
@@ -562,7 +562,7 @@ const monuments = [
     era: "8th–16th century CE",
     description:
       "The only pre-Mughal Islamic city in India still largely intact. The Jama Masjid here is considered an architectural masterpiece that directly influenced the mosque Akbar later built at Fatehpur Sikri. The hilltop Kalika Mata temple remains an active pilgrimage site.",
-    imageUrl: null,
+    imageUrl: "/monument-images/champaner-pavagadh.jpg",
   },
 
   // Assam
@@ -576,7 +576,7 @@ const monuments = [
     era: "18th century CE",
     description:
       "Asia's first amphitheatre, built for Ahom royalty to watch bullfights and buffalo fights. The two-storey oval pavilion, built partly without mortar, is the oldest surviving sports arena on the continent.",
-    imageUrl: null,
+    imageUrl: "/monument-images/rang-ghar.jpg",
   },
   {
     id: "majuli",
@@ -588,7 +588,7 @@ const monuments = [
     era: "15th century CE onward",
     description:
       "The world's largest river island (though rapidly shrinking due to erosion), home to Vaishnavite Sattra monasteries that have preserved a unique tradition of mask-making, classical dance, and illuminated manuscript writing for 600 years.",
-    imageUrl: null,
+    imageUrl: "/monument-images/majuli.jpg",
   },
   {
     id: "madan-kamdev",
@@ -600,7 +600,7 @@ const monuments = [
     era: "9th–10th century CE",
     description:
       "A ruined complex of over 50 temples on a forested hillside with exquisitely carved erotic sculpture comparable to Khajuraho — yet almost completely unknown outside Assam. Its lush, overgrown setting makes every visit feel like a rediscovery.",
-    imageUrl: null,
+    imageUrl: "/monument-images/madan-kamdev.jpg",
   },
 
   // Arunachal Pradesh
@@ -614,7 +614,7 @@ const monuments = [
     era: "17th century CE",
     description:
       "India's largest Buddhist monastery and the second-largest in Asia after Potala Palace in Lhasa. Perched at 10,000 feet, it houses 450 monks and a library of 400-year-old manuscripts including a 28-volume Kangyur written in gold ink.",
-    imageUrl: null,
+    imageUrl: "/monument-images/tawang-monastery.jpg",
   },
 
   // Ladakh
@@ -628,7 +628,7 @@ const monuments = [
     era: "10th–11th century CE",
     description:
       "Founded by the 'Great Translator' Rinchen Zangpo, Alchi's 1,000-year-old wall paintings are the oldest surviving Buddhist murals in the western Himalayas. Unlike most Ladakhi monasteries perched on hilltops, it sits calmly in the Indus valley.",
-    imageUrl: null,
+    imageUrl: "/monument-images/alchi-monastery.jpg",
   },
   {
     id: "leh-palace",
@@ -640,7 +640,7 @@ const monuments = [
     era: "17th century CE",
     description:
       "A nine-storey palace built by King Sengge Namgyal that strikingly resembles the Potala Palace in Lhasa — which was built shortly afterward. It dominates Leh from a craggy ridge and contains a collection of royal regalia and Thangka paintings.",
-    imageUrl: null,
+    imageUrl: "/monument-images/leh-palace.jpg",
   },
   {
     id: "hemis-monastery",
@@ -652,7 +652,7 @@ const monuments = [
     era: "17th century CE",
     description:
       "The richest and largest monastery in Ladakh. Every June, monks perform Cham masked dances at the Hemis Festival, and once every 12 years a colossal thangka (painted silk scroll) — one of the largest in the world — is unfurled for display.",
-    imageUrl: null,
+    imageUrl: "/monument-images/hemis-monastery.jpg",
   },
 
   // Tamil Nadu
@@ -666,7 +666,7 @@ const monuments = [
     era: "11th century CE",
     description:
       "Built by Raja Raja Chola I in just seven years, the 216-foot tower is the tallest temple vimana of its era. The 80-tonne capstone was raised to the summit using a ramp extending 6 kilometres — without elephants or modern machinery.",
-    imageUrl: null,
+    imageUrl: "/monument-images/brihadeeswarar-temple.jpg",
   },
   {
     id: "gangaikonda-cholapuram",
@@ -678,7 +678,7 @@ const monuments = [
     era: "11th century CE",
     description:
       "Built by Rajendra I after conquering Bengal and bringing back Ganges water on his elephants. The name means 'city of the Chola who took the Ganga.' The temple's sunken relief panels of Nataraja are finer than those at Thanjavur.",
-    imageUrl: null,
+    imageUrl: "/monument-images/gangaikonda-cholapuram.jpg",
   },
   {
     id: "airavatesvara-temple",
@@ -690,7 +690,7 @@ const monuments = [
     era: "12th century CE",
     description:
       "The most intimate of the three Great Living Chola Temples. The entire outer staircase is designed as a massive stone chariot complete with wheels and horses — an architectural idea the Konark Sun Temple echoed a century later.",
-    imageUrl: null,
+    imageUrl: "/monument-images/airavatesvara-temple.jpg",
   },
   {
     id: "tranquebar-fort",
@@ -702,7 +702,7 @@ const monuments = [
     era: "17th century CE",
     description:
       "The only surviving Danish fort in Asia, built in 1620 and held for over 200 years before being sold to the British. Tranquebar (Tharangambadi) remains a remarkably intact colonial town of Danish-style row houses on the Coromandel Coast.",
-    imageUrl: null,
+    imageUrl: "/monument-images/tranquebar-fort.jpg",
   },
   {
     id: "padmanabhapuram-palace",
@@ -714,7 +714,7 @@ const monuments = [
     era: "16th century CE",
     description:
       "The largest wooden palace complex in Asia and the traditional seat of the Travancore royal family. Its floors have been polished since the 16th century with a mix of egg white, charcoal, and vegetable dye — producing a mirror-like finish still visible today.",
-    imageUrl: null,
+    imageUrl: "/monument-images/padmanabhapuram-palace.jpg",
   },
 
   // Kerala
@@ -728,7 +728,7 @@ const monuments = [
     era: "16th century CE",
     description:
       "Built by the Portuguese in 1555 as a gift to the Raja of Cochin. The murals inside — depicting the Ramayana and Mahabharata in Kerala's flat, two-dimensional painting style — are among the largest and finest examples of this tradition anywhere.",
-    imageUrl: null,
+    imageUrl: "/monument-images/mattancherry-palace.jpg",
   },
   {
     id: "bekal-fort",
@@ -740,7 +740,7 @@ const monuments = [
     era: "17th century CE",
     description:
       "The largest and best-preserved fort in Kerala, jutting into the Arabian Sea on a headland. Its unusual keyhole-shaped design lets defenders fire along the outer walls through angled rifle holes. Later restored by Hyder Ali's father.",
-    imageUrl: null,
+    imageUrl: "/monument-images/bekal-fort.jpg",
   },
 
   // Delhi
@@ -754,7 +754,7 @@ const monuments = [
     era: "16th century CE",
     description:
       "The first true Mughal garden-tomb and the direct architectural prototype of the Taj Mahal — built 60 years before it by Humayun's widow. The double dome, char bagh layout, and red sandstone with white marble inlay were all innovations pioneered here.",
-    imageUrl: null,
+    imageUrl: "/monument-images/humayuns-tomb.jpg",
   },
 ];
 
