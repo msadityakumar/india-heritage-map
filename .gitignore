@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Env files (may hold database URLs with passwords)
+.env
+.env.*
+!.env.example
