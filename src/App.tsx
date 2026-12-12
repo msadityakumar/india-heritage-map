@@ -3,7 +3,11 @@ import MapView from "./components/MapView";
 import SidePanel from "./components/SidePanel";
 import SearchBar from "./components/SearchBar";
 import FilterBar, { type Filters } from "./components/FilterBar";
-import Timeline from "./components/Timeline";
+import EraChapters from "./components/timeline/EraChapters";
+import RegionSwimlanes from "./components/timeline/RegionSwimlanes";
+import TimeScrubber from "./components/timeline/TimeScrubber";
+import TimelineModeToggle from "./components/timeline/TimelineModeToggle";
+import { loadTimelineMode, saveTimelineMode, type TimelineMode } from "./lib/timelineMode";
 import LoginModal from "./components/LoginModal";
 import MyPlacesPanel from "./components/MyPlacesPanel";
 import { useAuth } from "./auth/context";
@@ -26,6 +30,7 @@ function App() {
   const [flyTarget, setFlyTarget] = useState<Monument | null>(null);
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
   const [view, setView] = useState<"map" | "timeline">("map");
+  const [timelineMode, setTimelineMode] = useState<TimelineMode>(loadTimelineMode);
   const [statuses, setStatuses] = useState<Record<string, MonumentStatus>>({});
   const [loginOpen, setLoginOpen] = useState(false);
   const [myPlacesOpen, setMyPlacesOpen] = useState(false);
@@ -143,6 +148,14 @@ function App() {
     setFlyTarget(m);
   }
 
+  function changeTimelineMode(mode: TimelineMode) {
+    setTimelineMode(mode);
+    saveTimelineMode(mode);
+  }
+
+  // "Map + time" is still a map, so it keeps the side panel and legend.
+  const showsMap = view === "map" || timelineMode === "scrubber";
+
   const markedCount = Object.keys(statuses).length;
 
   return (
@@ -197,7 +210,25 @@ function App() {
         {loading ? (
           <p className="loading">Loading monuments…</p>
         ) : view === "timeline" ? (
-          <Timeline monuments={filteredMonuments} onSelect={handleTimelineSelect} />
+          <div className="timeline-shell">
+            <TimelineModeToggle mode={timelineMode} onChange={changeTimelineMode} />
+            <div className="timeline-body">
+              {timelineMode === "chapters" && (
+                <EraChapters monuments={filteredMonuments} onSelect={handleTimelineSelect} />
+              )}
+              {timelineMode === "lanes" && (
+                <RegionSwimlanes monuments={filteredMonuments} onSelect={handleTimelineSelect} />
+              )}
+              {timelineMode === "scrubber" && (
+                <TimeScrubber
+                  monuments={filteredMonuments}
+                  statuses={statuses}
+                  onSelect={setSelected}
+                  flyTarget={flyTarget}
+                />
+              )}
+            </div>
+          </div>
         ) : (
           <MapView
             monuments={filteredMonuments}
@@ -206,7 +237,7 @@ function App() {
             flyTarget={flyTarget}
           />
         )}
-        {view === "map" && (
+        {showsMap && (
           <SidePanel
             monument={selected}
             status={selected ? statuses[selected.id] : undefined}
